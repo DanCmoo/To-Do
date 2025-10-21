@@ -45,3 +45,4 @@ D:\Universidad XD\Programas\PRUEBATECNICA\TO-DO\obj\Debug\net8.0\refint\TO-DO.dl
 D:\Universidad XD\Programas\PRUEBATECNICA\TO-DO\obj\Debug\net8.0\TO-DO.pdb
 D:\Universidad XD\Programas\PRUEBATECNICA\TO-DO\obj\Debug\net8.0\TO-DO.genruntimeconfig.cache
 D:\Universidad XD\Programas\PRUEBATECNICA\TO-DO\obj\Debug\net8.0\ref\TO-DO.dll
+D:\Universidad XD\Programas\PRUEBATECNICA\TO-DO\obj\Debug\net8.0\TO-DO.sourcelink.json

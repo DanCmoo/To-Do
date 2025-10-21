@@ -23,6 +23,17 @@ builder.Services.AddScoped<ITaskRepository, TaskRepository>();
 // Registro de Servicios (Scoped - por petición HTTP)
 builder.Services.AddScoped<ITaskService, TaskService>();
 
+// Configuración de CORS (Desactivado - permite todos los orígenes)
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAll", policy =>
+    {
+        policy.AllowAnyOrigin()
+              .AllowAnyMethod()
+              .AllowAnyHeader();
+    });
+});
+
 // Configuración de Controllers
 builder.Services.AddControllers();
 
@@ -56,6 +67,9 @@ if (app.Environment.IsDevelopment())
 
 // Middleware de redirección HTTPS
 app.UseHttpsRedirection();
+
+// Habilitar CORS (permite todas las solicitudes)
+app.UseCors("AllowAll");
 
 // Middleware de autorización (para futuras implementaciones)
 app.UseAuthorization();
